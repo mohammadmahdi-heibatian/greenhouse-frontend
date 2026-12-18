@@ -449,7 +449,7 @@ function AboutMe() {
         </p>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
           <a
-            href="https://github.com/death404mmd"
+            href="https://github.com/mohammadmahdi-heibatian"
             target="_blank"
             rel="noreferrer"
             style={linkButtonStyle}
@@ -457,11 +457,11 @@ function AboutMe() {
             <Github size={15} /> GitHub
           </a>
           <a href="mailto:mohammadmahdi.heibatian@gmail.com" style={linkButtonStyle}>
-            <Mail size={15} /> Email me
+            <Mail size={15} /> mohammadmahdi.heibatian@gmail.com
           </a>
           {/* Replace this href with your real ResearchGate profile URL */}
           <a
-            href="https://www.researchgate.net/profile/YOUR_PROFILE"
+            href="https://www.researchgate.net/profile/Mohammadmahdi-Heibatian-Ghalehsalimi"
             target="_blank"
             rel="noreferrer"
             style={linkButtonStyle}
