@@ -441,11 +441,11 @@ function AboutMe() {
       >
         <h3 style={{ fontSize: 19, fontWeight: 700, marginBottom: 6 }}>Mohammadmahdi Heibatian Ghalehsalimi</h3>
         <p style={{ fontSize: 14, color: "var(--text-muted)", lineHeight: 1.7, marginBottom: 18 }}>
-          I'm a hands-on hardware and embedded systems enthusiast, currently applying to an
-          Ausbildung (vocational apprenticeship) program in Germany. This greenhouse project is
-          my way of learning by building: soldering and debugging the electronics myself, then
-          extending it into a full-stack IoT system - firmware, backend, database, and a live web
-          panel - end to end.
+          Mohammadmahdi Heibatian Ghalehsalimi
+
+I developed Smart Greenhouse as an end-to-end IoT project that combines embedded systems with full-stack software development. The system uses an ESP32 to collect sensor data and control connected devices, while a Node.js backend handles the automation logic and communication with a React-based web dashboard. Supabase and PostgreSQL manage user accounts and greenhouse data.
+
+Through this project, I focused on building a reliable, connected system, from hardware integration and firmware to backend development, database management, and an interactive user interface.
         </p>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
           <a
